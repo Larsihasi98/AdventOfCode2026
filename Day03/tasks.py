@@ -1,5 +1,8 @@
 import os
 import numpy as np
+import time
+
+start = time.time()
 
 Day = 3
 test=False
@@ -129,10 +132,12 @@ def task02(input):
     return squares_found
 
 input = parse_input(input)
-#try:
-print(task02(input))
-#except Exception as e:
-#    print(e)
+
+result = task02(input)
+time.sleep(1)
+end = time.time()
+print(f"Result: {result} reached in {end - start} seconds")
+
 if DEBUG:
     with open(os.path.join(root, 'debug_log.txt'), 'w') as out:
         out.write(DEBUG_log)
