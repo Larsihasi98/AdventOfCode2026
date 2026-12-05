@@ -154,10 +154,24 @@ def task01(input):
 def task02(input):
     global DEBUG_log
     output = 0
+    buttons = parse_input(input)
+    # Set up potential combinations:
+    numbers_reached = [0]
+    current_numbers = [0]
+    while len(current_numbers) > 0:
+        next_numbers = []
+        for number in current_numbers:
+            for button in buttons:
+                next_number = press_button(button['operation'], number, button['parameters'])
+                if (not next_number in numbers_reached) and (len(str(next_number)) < 5):
+                    numbers_reached.append(next_number)
+                    next_numbers.append(next_number)
+        current_numbers = next_numbers
+    output = sum(numbers_reached)
     return output
 
 try:
-    result = task01(input)
+    result = task02(input)
 except Exception as e:
     print(e)
 
