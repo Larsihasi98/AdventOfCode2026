@@ -1,0 +1,994 @@
+Found instance of operation 0 in [9]
+Found instance of operation 1 in [*9]
+Found instance of operation 2 in [/2]
+Found instance of operation 3 in [1->9]
+Found instance of operation 4 in [oct]
+Found instance of operation 5 in [bksp]
+The Operations are:  [9] [*9] [/2] [1->9] [oct] [bksp]
+Looking into button_sequence  [9]
+- 0 --> 9
+Looking into button_sequence  [*9]
+- 0 --> 0
+Looking into button_sequence  [/2]
+- 0 --> 0
+Looking into button_sequence  [1->9]
+- 0 --> 0
+Looking into button_sequence  [oct]
+- 0 --> 0
+Looking into button_sequence  [bksp]
+- 0 --> 0
+Looking into button_sequence  [9] [9]
+- 0 --> 9
+- 9 --> 99
+Looking into button_sequence  [9] [*9]
+- 0 --> 9
+- 9 --> 81
+Looking into button_sequence  [9] [/2]
+- 0 --> 9
+- 9 --> 4
+Looking into button_sequence  [9] [1->9]
+- 0 --> 9
+- 9 --> 9
+Looking into button_sequence  [9] [oct]
+- 0 --> 9
+- 9 --> 11
+Looking into button_sequence  [9] [bksp]
+- 0 --> 9
+- 9 --> 0
+Looking into button_sequence  [*9] [9]
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [*9] [*9]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [/2]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [1->9]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [oct]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [bksp]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [9]
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [/2] [*9]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [/2]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [1->9]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [oct]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [bksp]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [9]
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [1->9] [*9]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [/2]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [1->9]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [oct]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [bksp]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [9]
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [oct] [*9]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [/2]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [1->9]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [oct]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [bksp]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [9]
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [bksp] [*9]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [/2]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [1->9]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [oct]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [bksp]
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [9] [9] [9]
+- 0 --> 9
+- 9 --> 99
+- 99 --> 999
+Looking into button_sequence  [9] [9] [*9]
+- 0 --> 9
+- 9 --> 99
+- 99 --> 891
+Looking into button_sequence  [9] [9] [/2]
+- 0 --> 9
+- 9 --> 99
+- 99 --> 49
+Looking into button_sequence  [9] [9] [1->9]
+- 0 --> 9
+- 9 --> 99
+- 99 --> 99
+Looking into button_sequence  [9] [9] [oct]
+- 0 --> 9
+- 9 --> 99
+- 99 --> 143
+Looking into button_sequence  [9] [9] [bksp]
+- 0 --> 9
+- 9 --> 99
+- 99 --> 9
+Looking into button_sequence  [9] [*9] [9]
+- 0 --> 9
+- 9 --> 81
+- 81 --> 819
+Looking into button_sequence  [9] [*9] [*9]
+- 0 --> 9
+- 9 --> 81
+- 81 --> 729
+Looking into button_sequence  [9] [*9] [/2]
+- 0 --> 9
+- 9 --> 81
+- 81 --> 40
+Looking into button_sequence  [9] [*9] [1->9]
+- 0 --> 9
+- 9 --> 81
+- 81 --> 89
+Looking into button_sequence  [9] [*9] [oct]
+- 0 --> 9
+- 9 --> 81
+- 81 --> 121
+Looking into button_sequence  [9] [*9] [bksp]
+- 0 --> 9
+- 9 --> 81
+- 81 --> 8
+Looking into button_sequence  [9] [/2] [9]
+- 0 --> 9
+- 9 --> 4
+- 4 --> 49
+Looking into button_sequence  [9] [/2] [*9]
+- 0 --> 9
+- 9 --> 4
+- 4 --> 36
+Looking into button_sequence  [9] [/2] [/2]
+- 0 --> 9
+- 9 --> 4
+- 4 --> 2
+Looking into button_sequence  [9] [/2] [1->9]
+- 0 --> 9
+- 9 --> 4
+- 4 --> 4
+Looking into button_sequence  [9] [/2] [oct]
+- 0 --> 9
+- 9 --> 4
+- 4 --> 4
+Looking into button_sequence  [9] [/2] [bksp]
+- 0 --> 9
+- 9 --> 4
+- 4 --> 0
+Looking into button_sequence  [9] [1->9] [9]
+- 0 --> 9
+- 9 --> 9
+- 9 --> 99
+Looking into button_sequence  [9] [1->9] [*9]
+- 0 --> 9
+- 9 --> 9
+- 9 --> 81
+Looking into button_sequence  [9] [1->9] [/2]
+- 0 --> 9
+- 9 --> 9
+- 9 --> 4
+Looking into button_sequence  [9] [1->9] [1->9]
+- 0 --> 9
+- 9 --> 9
+- 9 --> 9
+Looking into button_sequence  [9] [1->9] [oct]
+- 0 --> 9
+- 9 --> 9
+- 9 --> 11
+Looking into button_sequence  [9] [1->9] [bksp]
+- 0 --> 9
+- 9 --> 9
+- 9 --> 0
+Looking into button_sequence  [9] [oct] [9]
+- 0 --> 9
+- 9 --> 11
+- 11 --> 119
+Looking into button_sequence  [9] [oct] [*9]
+- 0 --> 9
+- 9 --> 11
+- 11 --> 99
+Looking into button_sequence  [9] [oct] [/2]
+- 0 --> 9
+- 9 --> 11
+- 11 --> 5
+Looking into button_sequence  [9] [oct] [1->9]
+- 0 --> 9
+- 9 --> 11
+- 11 --> 99
+Looking into button_sequence  [9] [oct] [oct]
+- 0 --> 9
+- 9 --> 11
+- 11 --> 13
+Looking into button_sequence  [9] [oct] [bksp]
+- 0 --> 9
+- 9 --> 11
+- 11 --> 1
+Looking into button_sequence  [9] [bksp] [9]
+- 0 --> 9
+- 9 --> 0
+- 0 --> 9
+Looking into button_sequence  [9] [bksp] [*9]
+- 0 --> 9
+- 9 --> 0
+- 0 --> 0
+Looking into button_sequence  [9] [bksp] [/2]
+- 0 --> 9
+- 9 --> 0
+- 0 --> 0
+Looking into button_sequence  [9] [bksp] [1->9]
+- 0 --> 9
+- 9 --> 0
+- 0 --> 0
+Looking into button_sequence  [9] [bksp] [oct]
+- 0 --> 9
+- 9 --> 0
+- 0 --> 0
+Looking into button_sequence  [9] [bksp] [bksp]
+- 0 --> 9
+- 9 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [9] [9]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 99
+Looking into button_sequence  [*9] [9] [*9]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 81
+Looking into button_sequence  [*9] [9] [/2]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 4
+Looking into button_sequence  [*9] [9] [1->9]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 9
+Looking into button_sequence  [*9] [9] [oct]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 11
+Looking into button_sequence  [*9] [9] [bksp]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 0
+Looking into button_sequence  [*9] [*9] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [*9] [*9] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [*9] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [*9] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [*9] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [*9] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [/2] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [*9] [/2] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [/2] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [/2] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [/2] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [/2] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [1->9] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [*9] [1->9] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [1->9] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [1->9] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [1->9] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [1->9] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [oct] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [*9] [oct] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [oct] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [oct] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [oct] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [oct] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [bksp] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [*9] [bksp] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [bksp] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [bksp] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [bksp] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [*9] [bksp] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [9] [9]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 99
+Looking into button_sequence  [/2] [9] [*9]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 81
+Looking into button_sequence  [/2] [9] [/2]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 4
+Looking into button_sequence  [/2] [9] [1->9]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 9
+Looking into button_sequence  [/2] [9] [oct]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 11
+Looking into button_sequence  [/2] [9] [bksp]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 0
+Looking into button_sequence  [/2] [*9] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [/2] [*9] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [*9] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [*9] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [*9] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [*9] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [/2] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [/2] [/2] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [/2] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [/2] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [/2] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [/2] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [1->9] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [/2] [1->9] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [1->9] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [1->9] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [1->9] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [1->9] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [oct] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [/2] [oct] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [oct] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [oct] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [oct] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [oct] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [bksp] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [/2] [bksp] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [bksp] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [bksp] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [bksp] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [/2] [bksp] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [9] [9]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 99
+Looking into button_sequence  [1->9] [9] [*9]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 81
+Looking into button_sequence  [1->9] [9] [/2]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 4
+Looking into button_sequence  [1->9] [9] [1->9]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 9
+Looking into button_sequence  [1->9] [9] [oct]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 11
+Looking into button_sequence  [1->9] [9] [bksp]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 0
+Looking into button_sequence  [1->9] [*9] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [1->9] [*9] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [*9] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [*9] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [*9] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [*9] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [/2] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [1->9] [/2] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [/2] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [/2] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [/2] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [/2] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [1->9] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [1->9] [1->9] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [1->9] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [1->9] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [1->9] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [1->9] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [oct] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [1->9] [oct] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [oct] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [oct] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [oct] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [oct] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [bksp] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [1->9] [bksp] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [bksp] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [bksp] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [bksp] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [1->9] [bksp] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [9] [9]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 99
+Looking into button_sequence  [oct] [9] [*9]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 81
+Looking into button_sequence  [oct] [9] [/2]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 4
+Looking into button_sequence  [oct] [9] [1->9]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 9
+Looking into button_sequence  [oct] [9] [oct]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 11
+Looking into button_sequence  [oct] [9] [bksp]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 0
+Looking into button_sequence  [oct] [*9] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [oct] [*9] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [*9] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [*9] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [*9] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [*9] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [/2] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [oct] [/2] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [/2] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [/2] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [/2] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [/2] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [1->9] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [oct] [1->9] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [1->9] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [1->9] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [1->9] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [1->9] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [oct] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [oct] [oct] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [oct] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [oct] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [oct] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [oct] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [bksp] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [oct] [bksp] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [bksp] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [bksp] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [bksp] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [oct] [bksp] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [9] [9]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 99
+Looking into button_sequence  [bksp] [9] [*9]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 81
+Looking into button_sequence  [bksp] [9] [/2]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 4
+Looking into button_sequence  [bksp] [9] [1->9]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 9
+Looking into button_sequence  [bksp] [9] [oct]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 11
+Looking into button_sequence  [bksp] [9] [bksp]
+- 0 --> 0
+- 0 --> 9
+- 9 --> 0
+Looking into button_sequence  [bksp] [*9] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [bksp] [*9] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [*9] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [*9] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [*9] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [*9] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [/2] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [bksp] [/2] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [/2] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [/2] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [/2] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [/2] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [1->9] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [bksp] [1->9] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [1->9] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [1->9] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [1->9] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [1->9] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [oct] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [bksp] [oct] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [oct] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [oct] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [oct] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [oct] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [bksp] [9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 9
+Looking into button_sequence  [bksp] [bksp] [*9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [bksp] [/2]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [bksp] [1->9]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [bksp] [oct]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Looking into button_sequence  [bksp] [bksp] [bksp]
+- 0 --> 0
+- 0 --> 0
+- 0 --> 0
+Possible Numbers:
+[0, 1, 2, 4, 5, 8, 9, 11, 13, 36, 40, 49, 81, 89, 99, 119, 121, 143, 729, 819, 891, 999]
+For a sum of 4268
