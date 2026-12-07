@@ -7,8 +7,8 @@ import math
 start = time.time()
 
 Day = 6
-test= True   
-DEBUG = True
+test= False   
+DEBUG = False
 DEBUG_log = ''
 root = os.path.join(os.getcwd(), f"Day{Day:02d}")
 
@@ -250,14 +250,17 @@ def task02(input):
     size = int(math.sqrt(len(grid_in)))
     ordered_grid = [[0 for y in range(size)] for x in range(size)]
 
-    ordered_grid[0][0] = light['value']
+    #ordered_grid[0][0] = light['value']
 
     # realised there is a much easier way to do this
     current_light = corner
     next_row_start = None
     for x in range(0, size):
         for y in range(0, size):
-            ordered_grid[x][y] = current_light['value']
+            check_str = current_light['value']
+            check_int = int(current_light['value'])
+            pass
+            ordered_grid[x][y] = check_int
             if x == 0:
                 if y == 0:
                     #start in corner, we go to option 1 of our connections:
@@ -270,23 +273,26 @@ def task02(input):
                     # next one only got 2 connections
                     for connection in current_light['connections']:
                         candidate = grid_in[connection['id']]
-                        if len(candidate['connections']) == 2 and (candidate['value'] is not ordered_grid[x][y-1]):
+                        if len(candidate['connections']) == 2 and (int(candidate['value']) != ordered_grid[x][y-1]):
                             next = candidate
                 else:
                     #we go to the one with 3 connections that we didn't visit already
                     for connection in current_light['connections']:
                         candidate = grid_in[connection['id']]
-                        if len(candidate['connections']) == 3 and (candidate['value'] is not ordered_grid[x][y-1]):
+                        if len(candidate['connections']) == 3 and (int(candidate['value']) != ordered_grid[x][y-1]):
                             next = candidate
+                        else:
+                            pass
             else:
                 if y < size-1:
                     # takt the one that is connected to the top right corner
                     for connection in current_light['connections']:
                         candidate = grid_in[connection['id']]
-                        for candidates_connection in candidate['connections']:
-                            if candidates_connection['value'] == ordered_grid[x-1][y+1]:
-                                #we found our next one
-                                next = candidate
+                        if int(candidate['value']) != ordered_grid[x-1][y]: #don't take the top one
+                            for candidates_connection in candidate['connections']:
+                                if int(candidates_connection['value']) == ordered_grid[x-1][y+1]:
+                                    #we found our next one
+                                    next = candidate
                 elif y == size-1:
                     if x == size-1:
                         next = None #we done!
@@ -297,26 +303,119 @@ def task02(input):
                 if y == 0 and x < size-1:
                     for connection in current_light['connections']:
                         candidate = grid_in[connection['id']]
-                        if candidate['value'] != ordered_grid[x][y-1] and candidate['value'] != next['value']:
+                        if int(candidate['value']) != ordered_grid[x-1][y] and int(candidate['value']) != int(next['value']):
                             next_row_start = candidate
 
             current_light = next
 
+    #Create rotated and flipped arrays
+    def rotate_grid(grid_in):
+        grid_out = [[0 for y in range(len(grid_in))] for x in range(len(grid_in))]
+        for x in range(0, len(grid_in)):
+            for y in range(0, len(grid_in)):
+                grid_out[len(grid_in)-y-1][x] = grid_in[x][y]
+        return grid_out
+
+    def flip_grid(grid_in):
+        grid_out = [[0 for y in range(len(grid_in))] for x in range(len(grid_in))]
+        for x in range(0, len(grid_in)):
+            for y in range(0, len(grid_in)):
+                grid_out[y][x] = grid_in[x][y]
+        return grid_out
+
+
+    grids = []
+    grids.append(ordered_grid)
+    grids.append(rotate_grid(grids[0]))
+    grids.append(rotate_grid(grids[1]))
+    grids.append(rotate_grid(grids[2]))
+    grids.append(flip_grid(grids[0]))
+    grids.append(flip_grid(grids[1]))
+    grids.append(flip_grid(grids[2]))
+    grids.append(flip_grid(grids[3]))
+
     if DEBUG:
-        DEBUG_log += f'grid:\n'
-        for x in range(0, len(ordered_grid)):
-            DEBUG_log += f'-'
-            for y in range(0, len(ordered_grid)):
-                DEBUG_log += f'{ordered_grid[x][y]}-'
-            DEBUG_log += f'\n'
-
-    return ''
-
-    #the grid can be rotated and inverted
+        for i in range(0, len(grids)):
+            DEBUG_log += f'Possible grid {i}:\n'
+            for y in range(0, len(grids[i])):
+                DEBUG_log += f'-'
+                for x in range(0, len(grids[i])):
+                    DEBUG_log += f'{grids[i][x][y]}-'
+                DEBUG_log += f'\n'
+            DEBUG_log += '\n'
 
 
+    #We have our grids, now check which (if any) are the right one
 
-result = task02(input)
+    correct_grid = None
+    correct_offset = []
+    coords1 = None
+    coords2 = None
+    coords3 = None
+    if(test):
+        coords1 = [11,20]
+        coords2 = [10,22]
+        coords3 = [12,20]
+
+    else:
+        coords1 = [47,30]
+        coords2 = [29,59]
+        coords3 = [56,35]
+
+    for i in range(0, len(grids)):
+        grid = grids[i]  
+        #find 1,2 and 3:
+        local_1 = [0,0]
+        local_2 = [0,0]
+        local_3 = [0,0]
+        for y in range(0, len(grid)):
+            for x in range(0, len(grid)):
+                xy = grid[x][y]
+                if grid[x][y] == 1:
+                    local_1 = [x,y]
+                elif grid[x][y] == 2:
+                    local_2 = [x,y]
+                elif grid[x][y] == 3:
+                    local_3 = [x,y]
+
+        x_offset = local_1[0]-coords1[0]
+        y_offset = local_1[1]-coords1[1]
+
+        #check if 2 and 3 fit:
+        two_fits = False
+        three_fits = False
+        if (local_2[0] - x_offset == coords2[0]):
+            if (local_2[1] - y_offset == coords2[1]):
+                two_fits = True
+                # 2 is correct
+        if local_3[0] - x_offset == coords3[0]:
+            if local_3[1] - y_offset == coords3[1]:
+                three_fits = True
+                # 3 is also correct
+        if three_fits and two_fits:    
+            correct_grid = grid
+            correct_offset = [x_offset, y_offset]
+        else:
+            two_fits = False
+            three_fits = False
+
+    #Find the coordinates for 7/2026:
+    goal = ''
+    goal_coords = [0,0]
+    if test:
+        goal = 7
+    else:
+        goal = 2026
+    for y in range(0, len(grid)):
+        for x in range(0, len(grid)):
+            if correct_grid[x][y] == goal:
+                goal_coords = [x-correct_offset[0],y-correct_offset[1]]
+    
+    return f'The coordinates for light {goal} are {goal_coords[0]},{goal_coords[1]}'
+
+
+
+#result = task02(input)
 try:
     result = task02(input)
 except Exception as e:
