@@ -1,0 +1,8 @@
+Location "D is at Coordinates 10606,13707
+Location "E is at Coordinates 10379,13888
+Location "C is at Coordinates 10515,13767
+Location "D is at Coordinates 10606,13707
+Location "D is at Coordinates 10606,13707
+Location "B is at Coordinates 10379,10787
+Location "B is at Coordinates 10379,10787
+Location "A is at Coordinates 10362,10948
